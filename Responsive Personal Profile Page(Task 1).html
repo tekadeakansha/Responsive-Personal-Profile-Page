@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Completion Tracking System</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+    body{
+      background:#f4f4f4;
+    }
+    nav{
+      background:#0077b6;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 30px;
+      flex-wrap:wrap;
+    }
+    nav h1{
+      color:white;
+      font-size:28px;
+    }
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-size:18px;
+    }
+    .buttons a{
+      text-decoration:none;
+      background:white;
+      color:#0077b6;
+      padding:8px 15px;
+      border-radius:5px;
+      margin-left:10px;
+      font-weight:bold;
+    }
+    .banner{
+      background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') no-repeat center center/cover;
+      height:400px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+    .banner-text{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+    }
+    .banner-text h2{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+    .about{
+      padding:50px 20px;
+      text-align:center;
+      background:white;
+    }
+    .about h2{
+      color:#0077b6;
+      margin-bottom:20px;
+      font-size:35px;
+    }
+    .about p{
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+      font-size:18px;
+    }
+    .features{
+      padding:50px 20px;
+      text-align:center;
+    }
+    .features h2{
+      color:#0077b6;
+      margin-bottom:30px;
+      font-size:35px;
+    }
+    .feature-container{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+    .card{
+      background:white;
+      width:280px;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+    .card h3{
+      color:#0077b6;
+      margin-bottom:10px;
+    }
+    footer{
+      background:#023e8a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:20px;
+    }
+    @media(max-width:768px){
+      nav{
+        flex-direction:column;
+        text-align:center;
+      }
+      nav ul{
+        flex-direction:column;
+        margin:15px 0;
+      }
+      .buttons{
+        margin-top:10px;
+      }
+      .banner{
+        height:300px;
+      }
+      .banner-text h2{
+        font-size:28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h1>ICTARS</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Features</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="buttons">
+      <a href="#">Login</a>
+      <a href="#">Register</a>
+    </div>
+  </nav>
+  <section class="banner">
+    <div class="banner-text">
+      <h2>Internship Completion Tracking and Reporting System</h2>
+      <p>Manage Internship Records Efficiently</p>
+    </div>
+  </section>
+  <section class="about">
+    <h2>About Project</h2>
+    <p>
+      Internship Completion Tracking and Reporting System is a web-based
+      platform that helps colleges and students manage internship details,
+      track completion progress, upload reports, and generate certificates
+      easily and efficiently.
+    </p>
+</section>
+  <section class="features">
+    <h2>Features</h2>
+    <div class="feature-container">
+      <div class="card">
+        <h3>Student Management</h3>
+        <p>Store and manage internship details of students.</p>
+      </div>
+      <div class="card">
+        <h3>Internship Application Tracking</h3>
+        <p>Track internship applications and approval status.</p>
+      </div>
+      <div class="card">
+        <h3>Internship Progress Monitoring</h3>
+        <p>Monitor internship progress and completion updates.</p>
+      </div>
+      <div class="card">
+        <h3>Attendance Management</h3>
+        <p>Maintain attendance records during internships.</p>
+      </div>
+      <div class="card">
+        <h3>Task Assignment Module</h3>
+        <p>Assign tasks and manage daily internship activities.</p>
+      </div>
+      <div class="card">
+        <h3>Report Submission System</h3>
+        <p>Allow students to submit internship reports online.</p>
+      </div>
+      <div class="card">
+        <h3>Document Upload Feature</h3>
+        <p>Upload certificates, reports, and required documents.</p>
+      </div>
+      <div class="card">
+        <h3>Mentor/Supervisor Dashboard</h3>
+        <p>Provide mentors access to monitor student performance.</p>
+      </div>
+      <div class="card">
+        <h3>Performance Evaluation</h3>
+        <p>Evaluate student internship performance effectively.</p>
+      </div>
+      <div class="card">
+        <h3>Notifications & Alerts</h3>
+        <p>Send reminders for submissions and important updates.</p>
+      </div>
+      <div class="card">
+        <h3>Admin Panel</h3>
+        <p>Manage students, mentors, reports, and system data.</p>
+      </div>
+      <div class="card">
+        <h3>Completion Certificate Generation</h3>
+        <p>Generate internship completion certificates automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Analytics & Reporting</h3>
+        <p>Generate reports and analyze internship statistics.</p>
+      </div>
+      <div class="card">
+        <h3>Chat or Communication Module</h3>
+        <p>Enable communication between students and mentors.</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>Designed by @AkanshaTekade</p>
+    <p>© 2026 Internship Completion Tracking System</p>
+  </footer>
+</body>
+</html>
